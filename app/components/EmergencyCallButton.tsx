@@ -34,7 +34,7 @@ export default function EmergencyCallButton() {
               24/7 emergency response available. Call now for immediate assistance.
             </p>
             <a
-              href="tel:+19195551234"
+              href="tel:+19194222442"
               className="block w-full bg-red-600 hover:bg-red-700 text-white font-bold py-3 rounded-lg text-center transition"
             >
               <Phone className="w-5 h-5 inline mr-2" />
@@ -55,7 +55,7 @@ export default function EmergencyCallButton() {
       {/* Desktop Emergency Call Button */}
       <div className="hidden md:fixed md:bottom-6 md:right-6 md:z-30 md:flex">
         <a
-          href="tel:+19195551234"
+          href="tel:+19194222442"
           className="bg-red-600 hover:bg-red-700 text-white rounded-full p-4 shadow-lg hover:shadow-xl transition transform hover:scale-110 flex items-center gap-2 px-6"
         >
           <Phone className="w-6 h-6" />

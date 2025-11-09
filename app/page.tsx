@@ -44,7 +44,7 @@ export default function Home() {
               />
               <div className="hidden sm:block">
                 <h1 className="text-xl font-bold text-slate-900">Raleigh Roofers</h1>
-                <p className="text-xs text-slate-600">Since 2004</p>
+                <p className="text-xs text-slate-600">Over 20 Years</p>
               </div>
             </div>
 
@@ -165,7 +165,7 @@ export default function Home() {
                 Get Free Estimate
               </button>
               <a
-                href="tel:+19195551234"
+                href="tel:+19194222442"
                 className="border-2 border-white hover:bg-white hover:text-blue-900 text-white font-bold px-8 py-4 rounded-lg transition"
               >
                 📞 Call Now
@@ -379,11 +379,11 @@ export default function Home() {
 
           <div className="grid md:grid-cols-2 gap-8 max-w-2xl mx-auto">
             <a
-              href="tel:+19195551234"
+              href="tel:+19194222442"
               className="bg-white text-blue-600 hover:bg-slate-100 font-bold px-8 py-4 rounded-lg transition transform hover:scale-105 flex items-center justify-center gap-2"
             >
               <Phone className="w-6 h-6" />
-              Call Now: (919) 555-1234
+              Call Now: (919) 422-2442
             </a>
             <a
               href="mailto:raleighroofers@gmail.com"
@@ -402,7 +402,7 @@ export default function Home() {
             <div className="bg-white/10 backdrop-blur-sm rounded-lg p-6">
               <MapPin className="w-8 h-8 mx-auto mb-3" />
               <p className="font-semibold mb-2">Serving Raleigh & Triangle</p>
-              <p className="text-sm text-blue-100">8805 Ashdown Court, Raleigh, NC</p>
+              <p className="text-sm text-blue-100">8805 Ashdown Court, Raleigh, NC 27613</p>
             </div>
             <div className="bg-white/10 backdrop-blur-sm rounded-lg p-6">
               <Users className="w-8 h-8 mx-auto mb-3" />
@@ -439,7 +439,7 @@ export default function Home() {
             </div>
             <div>
               <h4 className="font-bold mb-4">Contact</h4>
-              <p className="text-slate-400 mb-2">(919) 555-1234</p>
+              <p className="text-slate-400 mb-2">(919) 422-2442</p>
               <p className="text-slate-400">raleighroofers@gmail.com</p>
             </div>
           </div>

@@ -67,7 +67,7 @@ export default function RootLayout({
                 postalCode: '27613',
                 addressCountry: 'US'
               },
-              telephone: '+1-919-XXX-XXXX',
+              telephone: "+1-919-422-2442",
               url: 'https://raleigh-roofers.com',
               priceRange: '$$',
               areaServed: ['Raleigh', 'Durham', 'Chapel Hill', 'Wake County'],

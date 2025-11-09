@@ -29,7 +29,7 @@ export default function StormAlertBanner() {
 
         <div className="flex gap-3 flex-shrink-0">
           <a
-            href="tel:+19195551234"
+            href="tel:+19194222442"
             className="bg-white text-red-600 hover:bg-red-50 font-bold px-6 py-2 rounded-lg transition whitespace-nowrap"
           >
             Call Now
